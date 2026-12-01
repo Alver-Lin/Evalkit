@@ -13,6 +13,8 @@ backend/data/
 data/runs/
 data/reports/
 data/graders/
+data/configs/
+outputs/
 tools/node_modules/
 *.log
 .DS_Store
@@ -21,7 +23,6 @@ tools/node_modules/
 
 # Local workspace / agent
 .agents/
-data/configs/
 
 # Editor
 .vscode/
